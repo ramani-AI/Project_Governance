@@ -1,0 +1,507 @@
+@import '../../styles/variables.css';
+
+/* ===== AUTH CONTAINER ===== */
+
+.auth-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%);
+  padding: var(--space-lg);
+}
+
+.auth-card {
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-xl);
+  padding: var(--space-3xl);
+  max-width: 450px;
+  width: 100%;
+  border: 1px solid var(--border-color);
+}
+
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: var(--space-sm);
+  color: var(--color-primary);
+}
+
+.auth-subtitle {
+  text-align: center;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-2xl);
+  font-size: var(--font-size-sm);
+}
+
+/* ===== AUTH FORM ===== */
+
+.auth-form {
+  margin-bottom: var(--space-xl);
+}
+
+.auth-form .form-group {
+  margin-bottom: var(--space-lg);
+}
+
+.auth-form input {
+  width: 100%;
+  padding: var(--space-md) var(--space-lg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  font-size: var(--font-size-base);
+  transition: all var(--transition-fast);
+}
+
+.auth-form input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(44, 62, 80, 0.1);
+}
+
+.auth-form input.error {
+  border-color: var(--color-error);
+  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+}
+
+.auth-form .btn {
+  width: 100%;
+  padding: var(--space-md) var(--space-lg);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* ===== AUTH LINKS ===== */
+
+.auth-links {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-primary);
+  text-decoration: underline;
+  font-size: inherit;
+  transition: color var(--transition-fast);
+  font-weight: var(--font-weight-medium);
+}
+
+.link-btn:hover {
+  color: var(--color-accent);
+}
+
+/* ===== AUTH FOOTER ===== */
+
+.auth-footer {
+  text-align: center;
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.auth-footer p {
+  margin: 0;
+}
+
+.auth-footer .link-btn {
+  margin-left: var(--space-sm);
+  text-decoration: underline;
+}
+
+/* ===== FIELD ERROR ===== */
+
+.field-error {
+  color: var(--color-error);
+  font-size: var(--font-size-xs);
+  margin-top: var(--space-sm);
+  display: block;
+}
+
+.password-hint {
+  font-size: var(--font-size-xs);
+  color: var(--text-tertiary);
+  margin-top: var(--space-sm);
+  display: block;
+}
+/* Full-page luxury background */
+.lux-auth-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #020617;
+  color: #f9fafb;
+}
+
+/* remove hard-coded background-image here */
+.lux-auth-bg {
+  position: absolute;
+  inset: 0;
+  /* background-image: url('./images/alpago-login-bg.jpg'); */ /* removed */
+  background-size: cover;
+  background-position: center;
+  filter: blur(4px) brightness(0.8);
+  transform: scale(1.03);
+  z-index: 0;
+}
+
+/* Left imagery column */
+.lux-auth-media {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.lux-media-card {
+  border-radius: 18px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  background-size: cover;
+  background-position: center;
+}
+
+/* keep sizing, drop background-image (now set from JSX) */
+.lux-media-card.top {
+  height: 190px;
+}
+
+.lux-media-card.bottom {
+  height: 140px;
+}
+
+/* Full-page luxury background */
+.lux-auth-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #020617;
+  color: #f9fafb;
+}
+
+.lux-auth-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('/images/alpago-login-bg.jpg'); /* replace with your backdrop */
+  background-size: cover;
+  background-position: center;
+  filter: blur(4px) brightness(0.8);
+  transform: scale(1.03);
+  z-index: 0;
+}
+
+/* Shell centering the card */
+.lux-auth-shell {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1100px;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Outer glow frame */
+.lux-auth-glow {
+  position: absolute;
+  inset: 0;
+  margin: 2rem;
+  border-radius: 32px;
+  background: radial-gradient(circle at top, rgba(250, 204, 21, 0.25), transparent 55%);
+  opacity: 0.9;
+  filter: blur(12px);
+  pointer-events: none;
+}
+
+/* Main glass card */
+.lux-auth-card {
+  position: relative;
+  width: 100%;
+  border-radius: 28px;
+  padding: 2.5rem 3rem;
+  background: rgba(10, 18, 30, 0.9);
+  border: 1px solid rgba(248, 250, 252, 0.14);
+  box-shadow:
+    0 30px 80px rgba(15, 23, 42, 0.9),
+    0 0 0 1px rgba(15, 23, 42, 0.9);
+  backdrop-filter: blur(18px);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Header / logo */
+.lux-auth-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: center;
+  text-align: center;
+}
+
+.lux-logo-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  border: 1px solid rgba(250, 204, 21, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #fde68a;
+  background: radial-gradient(circle at 30% 0%, #facc15, #92400e);
+  box-shadow: 0 0 20px rgba(250, 204, 21, 0.4);
+}
+
+.lux-logo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.lux-logo-main {
+  font-size: 1.2rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #f9fafb;
+}
+
+.lux-logo-sub {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #e5e7eb;
+}
+
+/* Body: media + form */
+.lux-auth-body {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 2.25rem;
+  align-items: center;
+}
+
+/* Left imagery column */
+.lux-auth-media {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.lux-media-card {
+  border-radius: 18px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  background-size: cover;
+  background-position: center;
+}
+
+.lux-media-card.top {
+  height: 190px;
+  background-image: url('/images/alpago-villa.jpg'); /* pool/villa */
+}
+
+.lux-media-card.bottom {
+  height: 140px;
+  background-image: url('/images/alpago-supercar.jpg'); /* supercar */
+}
+
+/* Right form column */
+.lux-auth-form-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.lux-form-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #f9fafb;
+  margin: 0;
+}
+
+.lux-form-subtitle {
+  font-size: 0.9rem;
+  color: #cbd5f5;
+  margin: 0;
+}
+
+.lux-error-wrap {
+  margin-top: 0.5rem;
+}
+
+/* Form */
+.lux-auth-form {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.lux-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.lux-form-group label {
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e5e7eb;
+}
+
+.lux-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.lux-input-wrap input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  padding-right: 2.5rem;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  background: rgba(15, 23, 42, 0.85);
+  color: #f9fafb;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.lux-input-wrap input::placeholder {
+  color: #64748b;
+}
+
+.lux-input-wrap input:focus {
+  border-color: #facc15;
+  box-shadow: 0 0 0 1px rgba(250, 204, 21, 0.6);
+  background: rgba(15, 23, 42, 0.95);
+}
+
+.lux-input-icon {
+  position: absolute;
+  right: 1rem;
+  font-size: 0.8rem;
+  color: #e5e7eb;
+}
+
+/* Actions */
+.lux-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-top: 0.75rem;
+}
+
+.lux-btn {
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.9rem 2.4rem;
+  border-radius: 999px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.lux-btn-gold {
+  background: linear-gradient(135deg, #facc15, #f59e0b);
+  color: #111827;
+  box-shadow:
+    0 12px 25px rgba(148, 163, 184, 0.5),
+    0 0 0 1px rgba(248, 250, 252, 0.1);
+}
+
+.lux-btn-gold:hover:not(:disabled) {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.lux-btn-gold:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.8);
+}
+
+.lux-btn-gold:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+/* Links */
+.lux-link-sm {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.8rem;
+  color: #e5e7eb;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.15s ease, opacity 0.15s ease;
+}
+
+.lux-link-sm:hover {
+  color: #facc15;
+}
+
+.lux-link-accent {
+  color: #facc15;
+}
+
+/* Footer */
+.lux-auth-footer {
+  border-top: 1px solid rgba(148, 163, 184, 0.3);
+  padding-top: 1rem;
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: #cbd5e1;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .lux-auth-card {
+    padding: 2rem 2.25rem;
+  }
+
+  .lux-auth-body {
+    grid-template-columns: 1fr;
+  }
+
+  .lux-auth-media {
+    display: none; /* hide images on narrow screens or stack above by removing this */
+  }
+}
+
+@media (max-width: 640px) {
+  .lux-auth-shell {
+    padding: 1.25rem;
+  }
+
+  .lux-auth-card {
+    padding: 1.75rem 1.4rem;
+    border-radius: 22px;
+  }
+
+  .lux-form-title {
+    font-size: 1.4rem;
+  }
+}

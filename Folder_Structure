@@ -1,0 +1,108 @@
+# Backend Project Structure - FastAPI + SQL Server
+
+```
+backend/
+├── app/
+│   ├── __init__.py
+│   ├── main.py                 # FastAPI app initialization
+│   ├── config.py               # Configuration & environment variables
+│   ├── core/
+│   │   ├── __init__.py
+│   │   ├── security.py         # JWT, password hashing
+│   │   ├── db.py               # SQL Server connection
+│   │   └── middleware.py       # CORS, error handling
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── user.py             # User ORM model
+│   │   ├── employee.py         # Employee ORM model
+│   │   ├── department.py       # Department ORM model
+│   │   ├── project.py          # Project ORM model
+│   │   └── assignment.py       # ProjectAssignment ORM model
+│   ├── schemas/
+│   │   ├── __init__.py
+│   │   ├── user.py             # Pydantic schemas for users
+│   │   ├── employee.py         # Pydantic schemas for employees
+│   │   ├── department.py       # Pydantic schemas for departments
+│   │   ├── project.py          # Pydantic schemas for projects
+│   │   └── assignment.py       # Pydantic schemas for assignments
+│   ├── routes/
+│   │   ├── __init__.py
+│   │   ├── auth.py             # Login, signup, token refresh
+│   │   ├── users.py            # User CRUD endpoints
+│   │   ├── employees.py        # Employee CRUD endpoints
+│   │   ├── departments.py      # Department CRUD endpoints
+│   │   ├── projects.py         # Project CRUD endpoints
+│   │   └── assignments.py      # Assignment CRUD endpoints
+│   ├── crud/
+│   │   ├── __init__.py
+│   │   ├── user.py             # User database operations
+│   │   ├── employee.py         # Employee database operations
+│   │   ├── department.py       # Department database operations
+│   │   ├── project.py          # Project database operations
+│   │   └── assignment.py       # Assignment database operations
+│   └── utils/
+│       ├── __init__.py
+│       └── email.py            # Email sending (forgot password)
+├── requirements.txt            # Python dependencies
+├── .env                        # Environment variables
+└── run.py                      # Entry point
+```
+frontend/
+├── public/
+│   ├── index.html
+│   └── favicon.ico
+├── src/
+│   ├── index.jsx                    # Entry point
+│   ├── App.jsx                      # Main app component
+│   ├── config.js                    # API configuration
+│   ├── components/
+│   │   ├── common/
+│   │   │   ├── Navbar.jsx           # Navigation bar
+│   │   │   ├── Sidebar.jsx          # Sidebar navigation
+│   │   │   ├── Loading.jsx          # Loading spinner
+│   │   │   └── ErrorAlert.jsx       # Error message display
+│   │   ├── auth/
+│   │   │   ├── Login.jsx            # Login page
+│   │   │   ├── SignUp.jsx           # Registration page
+│   │   │   ├── ForgotPassword.jsx   # Forgot password page
+│   │   │   └── ChangePassword.jsx   # Change password modal
+│   │   ├── dashboard/
+│   │   │   ├── Dashboard.jsx        # Main dashboard
+│   │   │   └── StatsCard.jsx        # Stats cards
+│   │   ├── projects/
+│   │   │   ├── Projects.jsx         # Projects list/kanban
+│   │   │   ├── ProjectForm.jsx      # Add/Edit project
+│   │   │   ├── ProjectCard.jsx      # Project card
+│   │   │   └── KanbanBoard.jsx      # Kanban board view
+│   │   ├── employees/
+│   │   │   ├── Employees.jsx        # Employees list
+│   │   │   ├── EmployeeForm.jsx     # Add/Edit employee
+│   │   │   └── EmployeeCard.jsx     # Employee card
+│   │   └── departments/
+│   │       ├── Departments.jsx      # Departments list
+│   │       ├── DepartmentForm.jsx   # Add/Edit department
+│   │       └── DepartmentCard.jsx   # Department card
+│   ├── hooks/
+│   │   ├── useAuth.js               # Auth context hook
+│   │   ├── useApi.js                # API calls hook
+│   │   └── usePagination.js         # Pagination hook
+│   ├── context/
+│   │   ├── AuthContext.jsx          # Authentication context
+│   │   └── AppContext.jsx           # Global app context
+│   ├── services/
+│   │   ├── authService.js           # Auth API calls
+│   │   ├── projectService.js        # Project API calls
+│   │   ├── employeeService.js       # Employee API calls
+│   │   └── departmentService.js     # Department API calls
+│   ├── styles/
+│   │   ├── App.css                  # Global styles
+│   │   ├── variables.css            # CSS variables (luxury theme)
+│   │   ├── components.css           # Component styles
+│   │   └── responsive.css           # Mobile responsive styles
+│   └── utils/
+│       ├── tokenManager.js          # Token storage/retrieval
+│       └── validators.js            # Form validators
+├── package.json
+├── .env
+└── vite.config.js
+```
